@@ -1,0 +1,33 @@
+node_modules/
+.env
+playwright-report/
+test-results/
+screenshots/
+tests/generated/
+*.log
+.DS_Store
+
+# Reports
+reports/*.html
+reports/*.json
+reports/@rerun.txt
+!reports/.gitkeep
+
+# Build
+dist/
+
+# Allure
+allure-results/
+allure-report/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
